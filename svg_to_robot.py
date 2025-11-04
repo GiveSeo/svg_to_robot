@@ -5,7 +5,7 @@ from roboid import *
 command = []             
 
 turtle = Turtle()
-SCALE = 25   
+SCALE = 25 # 거리 조절 값 입니다. 클 수록 출력되는 그림이 작아집니다.
 
 # 각도 함수
 def calculate_angle(p1, p2):
@@ -153,4 +153,5 @@ if __name__ == "__main__":
     svg_file = "Mouse.svg"
     
     get_largest_closed_path(svg_file, bezier_segments=5)
+
     generate_movement_commands(angle_threshold=1)
